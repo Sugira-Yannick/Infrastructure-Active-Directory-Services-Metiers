@@ -46,3 +46,7 @@ Images/      captures des consoles AD, DNS, GPO, partages
 ```
 
 Fait partie de la [refonte du SI Ouzbek Global](https://github.com/Sugira-Yannick/REFONTE-ET-SECURISATION-DU-SYSTEME-D-INFORMATION).
+
+## Licence
+
+Documentation sous licence [CC BY-NC-SA 4.0](LICENSE).

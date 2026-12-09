@@ -1,3 +1,5 @@
+![Infrastructure Active Directory et services métiers](https://repository-images.githubusercontent.com/1159480635/384718e1-c9ca-4959-a4d9-aa846933ffb0)
+
 # Active Directory et services métiers
 
 Socle d'identité de la refonte Ouzbek Global : annuaire, DNS interne, autorité de certification, serveur de fichiers et stratégies de groupe sur un contrôleur Windows Server 2025.
